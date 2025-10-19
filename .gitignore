@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.env
+*.sqlite3
+*.db
+# Data / models
+data/
+models/
+experiments/runs/
+*.pt
+*.pth
+*.ckpt
+# Logs
+logs/
+*.log
+# Node / frontend
+node_modules/
+web/build/
+# OS
+.DS_Store
+Thumbs.db
+EOF
