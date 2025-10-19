@@ -1,0 +1,13 @@
+data:
+  historical_period: "2y"
+  interval: "1d"
+
+model:
+  lookback_days: 60
+  batch_size: 64
+  epochs: 10
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  
